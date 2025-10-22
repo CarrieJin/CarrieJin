@@ -1,8 +1,6 @@
 # About MEEEE!!🥰
 
-Here are some ideas to get you started:
-
-- 🌱 I’m currently learning basic algorithm and something related to ai,like ML & RL
+- 🌱 I’m currently learning basic algorithm and doing my research concerning ai prompt engineering.
 - 👯 I’m looking to collaborate on everything cool and easy to greenhand
 - 🤔 I’m looking for help with intern/job instruction
 - 💬 Ask me about SJTU maybe hhh
